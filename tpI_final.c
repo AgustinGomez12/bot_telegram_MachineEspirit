@@ -3,7 +3,7 @@
 #include <string.h>
 #include <unistd.h>
 #include <curl/curl.h>
-
+//https://github.com/AgustinGomez12/bot_telegram_MachineEspirit <--link repo
 struct memory {
   char *response;
   size_t size;
