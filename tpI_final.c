@@ -12,7 +12,7 @@ static size_t cb(char *data, size_t size, size_t nmemb, void *clientp);
 void lecturaSegura(FILE *);
 void revicionPedido(char *);
 void busquedaTiempo(char*,char*,char[]);
-void imprecionComand(char*,char[],char[],char[]);
+
 int main(int argc, char *argv[]){
   char token[300] = {0};
   FILE *archToken = fopen("token.txt","r");
@@ -63,7 +63,7 @@ int main(int argc, char *argv[]){
   int validacionTexto[3] = {100,100,100};
   int validacionTexto2[9] = {1,1,1,1,1,1,1,1};
   char textIncial[50] = {0},*tiempoUnix = NULL,tiempo[100] = {0};
-  char lorem[900] = {0};
+  char lorem[950] = {0};
   
   
   CURLcode res;
